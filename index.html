@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24 Hour Electrician | Emergency Electrical Services</title>
+    
+    <!-- Open Graph Tags for WhatsApp/Social Preview -->
+    <meta property="og:title" content="⚡ Need an Electrician Now? | 24 Hour Electrician">
+    <meta property="og:description" content="Local, licensed experts available 24/7. 15-minute emergency response. Call for a free quote!">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=1200&h=630&fit=crop">
+    <meta property="og:type" content="website">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .fade-in { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-out; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        .glass-nav { background: rgba(15, 23, 42, 0.9); backdrop-filter: blur(10px); }
+        .safety-gradient { background: linear-gradient(135deg, #facc15 0%, #eab308 100%); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 overflow-x-hidden">
+
+    <nav class="fixed top-0 w-full z-50 glass-nav border-b border-slate-700">
+        <div class="container mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-yellow-400 rounded-lg flex items-center justify-center text-slate-900 shadow-lg">
+                    <i class="fas fa-bolt text-xl"></i>
+                </div>
+                <span class="text-white font-bold text-xl tracking-tight">24HR<span class="text-yellow-400">ELECTRICIAN</span></span>
+            </div>
+            
+            <div class="hidden md:flex gap-8 text-slate-300 font-medium">
+                <a href="#services" class="hover:text-yellow-400 transition">Services</a>
+                <a href="#why-us" class="hover:text-yellow-400 transition">Why Us</a>
+                <a href="#testimonials" class="hover:text-yellow-400 transition">Reviews</a>
+            </div>
+
+            <a href="tel:5550123" class="hidden md:block safety-gradient px-6 py-2 rounded-full font-bold text-slate-900 shadow-lg hover:scale-105 transition active:scale-95">
+                <i class="fas fa-phone mr-2"></i> +27 76 426 3852
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="menuBtn" class="md:hidden text-white text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section class="relative pt-32 pb-20 md:pt-48 md:pb-32 bg-slate-900 overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=2000" alt="Electrician Background" class="w-full h-full object-cover">
+        </div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 bg-yellow-400/10 border border-yellow-400/30 text-yellow-400 px-4 py-1 rounded-full text-sm font-bold mb-6 animate-pulse">
+                    <span class="relative flex h-2 w-2">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-yellow-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-yellow-400"></span>
+                    </span>
+                    AVAILABLE NOW: 15-MINUTE RESPONSE
+                </div>
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight mb-6">
+                    Power Out? We'll Fix It <span class="text-yellow-400 underline decoration-yellow-400/30">Fast.</span>
+                </h1>
+                <p class="text-xl text-slate-300 mb-8 max-w-xl">
+                    Don't sit in the dark. Your local 24/7 licensed electricians are on standby for repairs, safety checks, and emergency restores.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="tel:5550123" class="safety-gradient text-slate-900 px-8 py-4 rounded-xl font-bold text-center text-lg shadow-[0_0_20px_rgba(250,204,21,0.4)] hover:shadow-[0_0_30px_rgba(250,204,21,0.6)] transition-all">
+                        EMERGENCY CALL NOW
+                    </a>
+                    <a href="#services" class="bg-slate-800 text-white border border-slate-700 px-8 py-4 rounded-xl font-bold text-center text-lg hover:bg-slate-700 transition">
+                        View Services
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="bg-white border-b border-slate-200">
+        <div class="container mx-auto px-4 py-8">
+            <div class="flex flex-wrap justify-center md:justify-between items-center gap-8 opacity-50 grayscale">
+                <div class="flex items-center gap-2 font-bold text-xl italic"><i class="fas fa-shield-alt"></i> LICENSED</div>
+                <div class="flex items-center gap-2 font-bold text-xl italic"><i class="fas fa-check-circle"></i> INSURED</div>
+                <div class="flex items-center gap-2 font-bold text-xl italic"><i class="fas fa-award"></i> 5-STAR RATED</div>
+                <div class="flex items-center gap-2 font-bold text-xl italic"><i class="fas fa-history"></i> 20+ YRS EXP</div>
+            </div>
+        </div>
+    </div>
+
+    <section id="services" class="py-20 bg-slate-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-extrabold mb-4">Expert Electrical Solutions</h2>
+                <div class="w-20 h-1.5 bg-yellow-400 mx-auto rounded-full mb-6"></div>
+                <p class="text-slate-600 max-w-2xl mx-auto text-lg">No job is too big or too small. From flickering lights to total panel replacements, we do it all with safety as our #1 priority.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-2 transition-all group fade-in">
+                    <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 mb-6 group-hover:bg-yellow-400 group-hover:text-slate-900 transition-colors">
+                        <i class="fas fa-house-damage text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Emergency Repair</h3>
+                    <p class="text-slate-600 mb-4">Complete power loss, sparking outlets, or burning smells? We offer rapid intervention to prevent fire hazards.</p>
+                    <ul class="text-slate-500 space-y-2 mb-6">
+                        <li><i class="fas fa-check text-yellow-500 mr-2"></i> Short Circuit Repair</li>
+                        <li><i class="fas fa-check text-yellow-500 mr-2"></i> Power Outage Restore</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-2 transition-all group fade-in">
+                    <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 mb-6 group-hover:bg-yellow-400 group-hover:text-slate-900 transition-colors">
+                        <i class="fas fa-bolt-lightning text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Panel Upgrades</h3>
+                    <p class="text-slate-600 mb-4">Updating old fuse boxes to modern circuit breaker panels to handle today's high-demand appliances.</p>
+                    <ul class="text-slate-500 space-y-2 mb-6">
+                        <li><i class="fas fa-check text-yellow-500 mr-2"></i> 200 Amp Service</li>
+                        <li><i class="fas fa-check text-yellow-500 mr-2"></i> Surge Protection</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-2 transition-all group fade-in">
+                    <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 mb-6 group-hover:bg-yellow-400 group-hover:text-slate-900 transition-colors">
+                        <i class="fas fa-lightbulb text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Lighting Design</h3>
+                    <p class="text-slate-600 mb-4">Enhance your home's ambiance and security with professional interior and landscape lighting installations.</p>
+                    <ul class="text-slate-500 space-y-2 mb-6">
+                        <li><i class="fas fa-check text-yellow-500 mr-2"></i> Recessed LED Lights</li>
+                        <li><i class="fas fa-check text-yellow-500 mr-2"></i> Security Floodlights</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-slate-900 text-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2 fade-in">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6">Schedule a Free Safety Inspection</h2>
+                    <p class="text-slate-400 text-lg mb-8">Not an emergency? Get ahead of potential risks. Our experts will audit your home's wiring and provide a transparent, upfront quote.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-yellow-400/20 flex items-center justify-center text-yellow-400">
+                                <i class="fas fa-tag"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Transparent Pricing</h4>
+                                <p class="text-slate-400 text-sm">No hidden fees, no overtime charges.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-yellow-400/20 flex items-center justify-center text-yellow-400">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Master Electricians</h4>
+                                <p class="text-slate-400 text-sm">Fully vetted and highly trained technicians.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 w-full fade-in">
+                    <div class="bg-white rounded-3xl p-8 text-slate-900 shadow-2xl">
+                        <form id="contactForm" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-bold mb-2">Name</label>
+                                    <input type="text" required placeholder="John Doe" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-yellow-400 transition">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-bold mb-2">Phone</label>
+                                    <input type="tel" required placeholder="(555) 000-0000" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-yellow-400 transition">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold mb-2">Service Needed</label>
+                                <select class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-yellow-400 transition bg-white">
+                                    <option>Emergency Repair</option>
+                                    <option>Safety Inspection</option>
+                                    <option>Panel Upgrade</option>
+                                    <option>New Installation</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold mb-2">Message</label>
+                                <textarea rows="3" placeholder="Tell us about the issue..." class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-yellow-400 transition"></textarea>
+                            </div>
+                            <button type="submit" class="w-full safety-gradient py-4 rounded-xl font-bold text-lg shadow-lg hover:brightness-105 transition active:scale-95">
+                                GET FREE QUOTE
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-20 bg-slate-50 overflow-hidden">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-extrabold text-center mb-12">What Your Neighbors Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 fade-in">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 mb-6 italic">"My power went out at 2 AM. I called 24HR Electrician and they were at my door in 20 minutes. Fixed the blown fuse box instantly. Life savers!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-slate-200"></div>
+                        <div>
+                            <p class="font-bold">Sarah Jenkins</p>
+                            <p class="text-xs text-slate-400">Homeowner</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 fade-in">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 mb-6 italic">"Transparent pricing and very professional. They upgraded our entire electrical panel in a single afternoon. Highly recommended!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-slate-200"></div>
+                        <div>
+                            <p class="font-bold">Michael Chen</p>
+                            <p class="text-xs text-slate-400">Restaurant Owner</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 fade-in">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 mb-6 italic">"I had sparking outlets that scared me. They came out, inspected everything, and found a loose wire that could have started a fire. So grateful."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-slate-200"></div>
+                        <div>
+                            <p class="font-bold">David Thompson</p>
+                            <p class="text-xs text-slate-400">Property Manager</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-500 py-12 pb-32 md:pb-12">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex items-center justify-center gap-2 mb-6">
+                <div class="w-8 h-8 bg-yellow-400 rounded flex items-center justify-center text-slate-900">
+                    <i class="fas fa-bolt text-sm"></i>
+                </div>
+                <span class="text-white font-bold text-lg">24HR ELECTRICIAN</span>
+            </div>
+            <p class="mb-6">Serving the Metro Area with 24/7 reliability since 2004.</p>
+            <div class="flex justify-center gap-6 text-xl mb-8">
+                <a href="#" class="hover:text-yellow-400"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="hover:text-yellow-400"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-yellow-400"><i class="fab fa-google"></i></a>
+            </div>
+            <p class="text-sm">© 2024 24 Hour Electrician Service. All rights reserved.</p>
+            <p class="text-[10px] mt-4 opacity-50 uppercase tracking-widest">Mockup Design for Presentation Purposes</p>
+        </div>
+    </footer>
+
+    <!-- STICKY MOBILE CTA -->
+    <div class="md:hidden fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] z-50">
+        <a href="tel:5550123" class="safety-gradient w-full py-4 rounded-2xl shadow-[0_10px_30px_rgba(0,0,0,0.3)] flex items-center justify-center gap-3 text-slate-900 font-black text-lg">
+            <i class="fas fa-phone-alt animate-bounce"></i> CALL AN ELECTRICIAN NOW
+        </a>
+    </div>
+
+    <!-- Demo Alert Modal -->
+    <div id="demoModal" class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-slate-950/80 hidden opacity-0 transition-opacity duration-300">
+        <div class="bg-white rounded-3xl p-8 max-w-sm w-full text-center shadow-2xl">
+            <div class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                <i class="fas fa-paper-plane"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-2">Inquiry Sent!</h3>
+            <p class="text-slate-600 mb-6">This is a demonstration. On a live site, your details would be sent directly to the dispatch team.</p>
+            <button onclick="closeModal()" class="w-full py-3 bg-slate-900 text-white rounded-xl font-bold">Close Preview</button>
+        </div>
+    </div>
+
+    <script>
+        // Intersection Observer for animations
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Form Submission Logic
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const modal = document.getElementById('demoModal');
+            modal.classList.remove('hidden');
+            setTimeout(() => modal.classList.add('opacity-100'), 10);
+        });
+
+        function closeModal() {
+            const modal = document.getElementById('demoModal');
+            modal.classList.remove('opacity-100');
+            setTimeout(() => modal.classList.add('hidden'), 300);
+        }
+
+        // Mobile Menu Logic
+        const menuBtn = document.getElementById('menuBtn');
+        menuBtn.addEventListener('click', () => {
+            // Placeholder for menu expansion logic
+            const currentScroll = window.scrollY;
+            window.scrollTo({ top: currentScroll + 1, behavior: 'smooth' });
+            alert("This menu would open on a live site. Use the sticky CTA for conversion!");
+        });
+    </script>
+</body>
+</html>
